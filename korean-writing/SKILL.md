@@ -40,6 +40,7 @@ description: 주제·메모·자료를 목적과 독자에 맞는 한국어 초�
 | 발행 뒤 반응 기록 | [`references/performance-log.md`](references/performance-log.md) |
 | 채널 포맷 결정 | [`references/publish-format.md`](references/publish-format.md) |
 | 리라이팅 | [`references/review-checklist.md`](references/review-checklist.md) |
+| 논증·문단 구성이 획일적이거나 한국어 연구 기반 편집 | [`../references/korean-editorial-evidence.md`](../references/korean-editorial-evidence.md) |
 | 단계별 납품 | [`references/output-rules.md`](references/output-rules.md) |
 | 8,000자 이상 | [`references/longform-guide.md`](references/longform-guide.md) |
 | context·voice | [`../references/context-voice-matrix.md`](../references/context-voice-matrix.md) |
